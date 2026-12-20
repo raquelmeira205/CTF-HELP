@@ -1,0 +1,7 @@
+# upstream clone (re-pull with: cd references/PayloadsAllTheThings && git pull)
+references/PayloadsAllTheThings/
+
+# scan output / loot
+scans/
+*.nmap
+*.gnmap
